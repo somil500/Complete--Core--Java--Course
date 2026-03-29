@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This repository contains my **100 Days Core Java Challenge**, where I am consistently practicing and improving my Java programming skills.
+This repository contains my **10 Days Core Java Challenge**, where I am consistently practicing and improving my Java programming skills.
 
 The goal of this project is to build a **strong foundation in Core Java** by solving problems, writing clean code, and understanding concepts deeply.
 
